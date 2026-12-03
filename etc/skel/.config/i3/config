@@ -428,6 +428,11 @@ exec --no-startup-id dex --autostart --environment i3
 # num lock activated
 #exec --no-startup-id numlockx on
 
+# keyboard double-triggers (key chatter): ignore a key pressed again within 40 ms
+# of its release. Needs xkbset (AUR). "exp =bouncekeys" stops X from switching it
+# off after 2 minutes idle. Lower 40 if fast double letters get dropped.
+#exec_always --no-startup-id xkbset bouncekeys 40 && xkbset exp =bouncekeys
+
 # configure multiple keyboard layouts and hotkey to switch (Alt+CAPSLOCK in this example)
 #exec --no-startup-id setxkbmap -layout 'us,sk' -variant altgr-intl,qwerty -option 'grp:alt_caps_toggle'
 
